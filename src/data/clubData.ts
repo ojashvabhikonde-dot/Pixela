@@ -382,7 +382,6 @@ export const CURRENT_LEADERS: LeaderMember[] = [
   {
     id: 'lead-chief',
     roleTitle: 'Chief',
-    badgeNote: 'Pixela Super Admin',
     name: 'Ojashva Bhikonde',
     skills: 'Photographer · Tech Guy · Event Planner',
     bio: 'Directs full-stack web architectures, digital platform systems, and automated event booking workflows for Pixela.',
@@ -406,7 +405,6 @@ export const CREW_MEMBERS: CrewMember[] = [
     email: 'namansable140@gmail.com',
     instagram: 'https://www.instagram.com/mai_nikkuuuuu?stkn=MWpybjlhN2djb3l5eA==',
     badges: ['Verified Crew', 'Exhibition Curator'],
-    eventCoverage: 'exibution · 2026-09-22 · Lead Shooter · Oriental Campus',
   image: '/media/crew-namansable140.jpg'
   },
   {
@@ -1062,6 +1060,136 @@ export const CREW_MEMBERS: CrewMember[] = [
       "Verified Crew"
     ],
     "image": "/media/crew-himanshsrma1313.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c45",
+    "code": "PX-45",
+    "name": "Kushagra Dangiwal",
+    "role": "Crew",
+    "department": "CSE",
+    "deptGroup": "CSE & AIML",
+    "yearSem": "Second Year (3rd Sem)",
+    "email": "dangiwal7@gmail.com",
+    "instagram": "https://www.instagram.com/kushagra_dangiwal?cnvx=MmhxdmJnZHVsbDRn",
+    "linkedin": "https://www.linkedin.com/in/kushagra-dangiwal-927662390",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-dangiwal7.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c46",
+    "code": "PX-46",
+    "name": "Sushil Anand",
+    "role": "Crew",
+    "department": "OCP",
+    "deptGroup": "Pharmacy & OIPR",
+    "yearSem": "Second Year (3rd Sem)",
+    "email": "Sushilanand411@gmail.com",
+    "instagram": "https://www.instagram.com/Sushill_anand",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-sushilanand411.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c47",
+    "code": "PX-47",
+    "name": "Anshika Singh Baghel",
+    "role": "Crew",
+    "department": "B.Pharma",
+    "deptGroup": "Pharmacy & OIPR",
+    "yearSem": "Second Year (3rd Sem)",
+    "email": "anshikasinghbaghel41@gmail.com",
+    "instagram": "https://www.instagram.com/Anshisocial",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-anshikasinghbaghel41.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c48",
+    "code": "PX-48",
+    "name": "Harshita Pali",
+    "role": "Crew",
+    "department": "CSE",
+    "deptGroup": "CSE & AIML",
+    "yearSem": "First Year (1st Sem)",
+    "email": "paliharshita04@gmail.com",
+    "instagram": "https://www.instagram.com/harshiii.iso",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-paliharshita04.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c49",
+    "code": "PX-49",
+    "name": "Chaitanya Raghuwanshi",
+    "role": "Crew",
+    "department": "B.Pharmacy",
+    "deptGroup": "Pharmacy & OIPR",
+    "yearSem": "Second Year (3rd Sem)",
+    "email": "chaitanya98266@gmail.com",
+    "instagram": "https://www.instagram.com/imnot_chaitanya?cnvx=NWEwbHJ4eTVocTlh",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-chaitanya98266.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c50",
+    "code": "PX-50",
+    "name": "Nikhil Gawande",
+    "role": "Crew",
+    "department": "Civil",
+    "deptGroup": "CSE & AIML",
+    "yearSem": "Third Year (5th Sem)",
+    "email": "nikhilgawande051@gmail.com",
+    "instagram": "https://www.instagram.com/btech_babua?bqrl=amRjajZpNHNtd25p",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-nikhilgawande051.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c51",
+    "code": "PX-51",
+    "name": "Pankaj Sharma",
+    "role": "Crew",
+    "department": "CSE - AIML",
+    "deptGroup": "CSE & AIML",
+    "yearSem": "Third Year (5th Sem)",
+    "email": "sharmapankaj9575@gmail.com",
+    "instagram": "https://www.instagram.com/__pankaj__2520?bqrl=MW9ocTN5N3h4Ym9hdA==",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-sharmapankaj9575.jpg",
+    "imagePosition": "50% 25%"
+  },
+  {
+    "id": "c52",
+    "code": "PX-52",
+    "name": "Deepak Joshi",
+    "role": "Crew",
+    "department": "AIML",
+    "deptGroup": "CSE & AIML",
+    "yearSem": "Second Year (3rd Sem)",
+    "email": "mr.deepakjoshi0990@gmail.com",
+    "instagram": "https://www.instagram.com/empty.deepak?jplx=MW42MHUwbnl2bmZ4MA==",
+    "portfolio": "https://www.instagram.com/empty.deepak?jplx=MW42MHUwbnl2bmZ4MA==",
+    "badges": [
+      "Verified Crew"
+    ],
+    "image": "/media/crew-deepakjoshi0990.jpg",
     "imagePosition": "50% 25%"
   }
 ];
