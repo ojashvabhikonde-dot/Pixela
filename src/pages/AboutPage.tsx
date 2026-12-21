@@ -83,7 +83,7 @@ export default function AboutPage() {
             <div className="lg:col-span-6 grid grid-cols-2 gap-4">
               <ViewfinderCard className="col-span-2 aspect-[618/580]" showGridOnHover>
                 <img
-                  src="/media/pixela-emblem.jpg"
+                  src="/media/pixela-emblem.webp"
                   alt="Pixela Photography Club emblem — Behind the Glass"
                   className="w-full h-full object-contain bg-[#09090c]"
                 />
@@ -93,14 +93,14 @@ export default function AboutPage() {
               </ViewfinderCard>
               <ViewfinderCard className="aspect-[4/3]">
                 <img
-                  src="/media/camera1.jpg"
+                  src="/media/camera1.webp"
                   alt="35mm film camera heritage"
                   className="w-full h-full object-cover"
                 />
               </ViewfinderCard>
               <ViewfinderCard className="aspect-[4/3]">
                 <img
-                  src="/media/camera2.jpg"
+                  src="/media/camera2.webp"
                   alt="SLR optics"
                   className="w-full h-full object-cover"
                 />

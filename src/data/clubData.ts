@@ -185,7 +185,7 @@ export const CORE_PILLARS: CorePillar[] = [
     description:
       'Honest storytelling through unmanipulated, raw compositions that challenge the eye—from quiet morning corridors at OGI Bhopal to high-energy fest stages.',
     highlights: ['Candid Documentation', 'Street & Horizon Framing', 'Visual Storytelling'],
-    image: '/media/street1.jpg',
+    image: '/media/street1.webp',
   },
   {
     id: 'precision',
@@ -195,7 +195,7 @@ export const CORE_PILLARS: CorePillar[] = [
     description:
       'Mastery over the glass. We push the boundaries of gear, exposure, lighting contrast, Lightroom color grading, and 4K event aftermovies to achieve professional grade results.',
     highlights: ['Lightroom Color Grading', '4K Event Aftermovies', 'VFX & Editing Pipelines'],
-    image: '/media/cinema1.jpg',
+    image: '/media/cinema1.webp',
   },
   {
     id: 'growth',
@@ -205,7 +205,7 @@ export const CORE_PILLARS: CorePillar[] = [
     description:
       'A collaborative ecosystem where members mentor each other across CSE, AIML, Data Science, Pharmacy, OIPR, and OCP to refine their craft in photography, cinematography, editing, and visual design.',
     highlights: ['12+ Workshops & Walks', 'Peer Frame Critiques', 'Cross-Department Crew'],
-    image: '/media/darkroom.jpg',
+    image: '/media/darkroom.webp',
   },
   {
     id: 'exhibitions',
@@ -215,7 +215,7 @@ export const CORE_PILLARS: CorePillar[] = [
     description:
       'From documenting 120+ campus events to organizing Shutter Stories—OGI Bhopal’s landmark first self-organized public photography exhibition—Pixela brings student vision onto gallery walls.',
     highlights: ['120+ Exhibited Prints', '600+ Attendees', '6 Award Categories'],
-    image: '/media/concert1.jpg',
+    image: '/media/concert1.webp',
   },
 ];
 
@@ -231,7 +231,7 @@ export const CLUB_EVENTS: ClubEvent[] = [
       "Pixela's landmark first self-organized public photography exhibition at Oriental Campus—featuring Single Entry (₹79), 3 Entries (₹149), and 8 Entries (₹309), Artist Showcase, Food Stalls, Fun Games, and free masterclasses in Animation, VFX, Graphic Design, and Photography Labs.",
     outputSpecs: '120+ Exhibited Prints · 600+ Attendees · 6 Award Categories',
     leadUnit: 'Pixela Core & Exhibition Curators',
-    image: '/media/shutter-stories-team.jpg',
+    image: '/media/shutter-stories-team.webp',
   },
   {
     id: 'manuabhan-tekri',
@@ -244,7 +244,7 @@ export const CLUB_EVENTS: ClubEvent[] = [
       'Outdoor golden-hour and horizon expedition above Bhopal focused on natural backlighting, silhouette framing, and wide landscape perspective.',
     outputSpecs: 'Hilltop Horizon Studies · Crew Critique Session',
     leadUnit: 'Anugya Jha & Still Crew',
-    image: '/media/photowalk-manuabhan.jpg',
+    image: '/media/photowalk-manuabhan.webp',
   },
   {
     id: 'ith-bhopal',
@@ -257,7 +257,7 @@ export const CLUB_EVENTS: ClubEvent[] = [
       'Architectural study exploring symmetrical stone corridors, heritage textures, directional daylight shadows, and geometric composition.',
     outputSpecs: 'Architectural Symmetry & Monochrome Prints',
     leadUnit: 'Pixela Photography Circle',
-    image: '/media/photowalk-ith.jpg',
+    image: '/media/photowalk-ith.webp',
   },
   {
     id: 'campus-exhibition-sep26',
@@ -270,7 +270,7 @@ export const CLUB_EVENTS: ClubEvent[] = [
       'Official visual documentation of the September campus exhibition led on the floor by verified Pixela crew shooters and curators.',
     outputSpecs: 'Lead Shooter: Naman Sable · Curated Event Set',
     leadUnit: 'Exhibition Crew Unit',
-    image: '/media/campus-exhibition-coverage.jpg',
+    image: '/media/campus-exhibition-coverage.webp',
   },
   {
     id: 'OGI-aftermovies',
@@ -283,7 +283,7 @@ export const CLUB_EVENTS: ClubEvent[] = [
       'Full-scale still photography and directed visual aftermovies for Oriental Campus fests, technical symposiums, guest sessions, and student showcases.',
     outputSpecs: '12K+ Shots Captured · Multi-Cam Fest Aftermovies',
     leadUnit: 'Sarthak Gargav & Cinema Crew',
-    image: '/media/concert2.jpg',
+    image: '/media/concert2.webp',
   },
   {
     id: 'lightroom-masterclasses',
@@ -296,7 +296,7 @@ export const CLUB_EVENTS: ClubEvent[] = [
       'Open-floor student sessions covering manual exposure, Lightroom color grading, visual design, and post-production workflows for incoming creators.',
     outputSpecs: '12+ Workshops & Photowalks · 150+ Global Artists Highlighted',
     leadUnit: 'Core Leadership & Senior Crew',
-    image: '/media/cinema2.jpg',
+    image: '/media/cinema2.webp',
   },
 ];
 
@@ -309,7 +309,7 @@ export const HISTORY_ERAS: HistoryEra[] = [
     story:
       'Pixela Photography Club started at Oriental Group of Institutes (OGI), Bhopal when founder Ishu Yadav (Ex Prime, Founder & Creative Director) and Gourav Choudhary (Ex Co Prime) brought together a small group of students who shared a passion for light, camera craft, and honest visual storytelling.',
     milestone: 'Established Pixela’s founding charter, identity, and first campus shoots.',
-    image: '/media/camera1.jpg',
+    image: '/media/camera1.webp',
   },
   {
     years: '2024 — 2025',
@@ -319,7 +319,7 @@ export const HISTORY_ERAS: HistoryEra[] = [
     story:
       'Led by Shivansh Yadav and Shrey Shrivastava, Pixela expanded beyond casual campus shoots into structured event coverage, cinematography, and cohesive media strategy across Oriental Campus.',
     milestone: 'Formalized event cinematography & visual design workflows at OGI Bhopal.',
-    image: '/media/camera2.jpg',
+    image: '/media/camera2.webp',
   },
   {
     years: '2025 — 2026',
@@ -330,7 +330,7 @@ export const HISTORY_ERAS: HistoryEra[] = [
     story:
       'Under Dev Bhagat, Vaishnavi Shukla, and four Chiefs (Anshul Kushwaha, Devashish Jumle, Om Pachori, and Prem Raj), Pixela scaled into a 70+ member community spanning photography, cinematography, editing, web engineering, and design—organizing Manuabhan Tekri and ITH Bhopal photowalks and hosting Shutter Stories Photography Exhibition 2026 (120+ curated prints from 450+ submissions, 600+ attendees).',
     milestone: '12K+ shots photographed · 120+ events covered · Shutter Stories 2026.',
-    image: '/media/darkroom.jpg',
+    image: '/media/darkroom.webp',
   },
   {
     years: 'PRESENT',
@@ -341,7 +341,7 @@ export const HISTORY_ERAS: HistoryEra[] = [
     story:
       'Today, under Faculty Coordinator Dr. Sumit Vasishtha (HOD of AIML, OGI Bhopal), Pixela is steered by Prime Sarthak Gargav, Co Prime Anugya Jha, and Chief Ojashva Bhikonde alongside 12 active registered crew members across CSE, AIML, Data Science, Pharmacy, OIPR, and OCP.',
     milestone: 'Active 12-member official crew · 70+ community · pixela@oriental.ac.in.',
-    image: '/media/macro1.jpg',
+    image: '/media/macro1.webp',
   },
 ];
 
@@ -353,7 +353,7 @@ export const FACULTY_COORDINATORS: FacultyCoordinator[] = [
     department: 'HOD of AIML Department · OGI Bhopal',
     note: 'Guides Pixela’s institutional vision, official campus media coverage, and creative growth across the Oriental Group of Institutes.',
     email: 'Sumitvashishtha@oriental.ac.in',
-    image: '/media/faculty-sumit.png',
+    image: '/media/faculty-sumit.webp',
   },
 ];
 
@@ -367,7 +367,7 @@ export const CURRENT_LEADERS: LeaderMember[] = [
     instagram: 'https://www.instagram.com/shuttterbugg_?igsh=MTQ1aXh4Z2I3eWd6Zw==',
     linkedin:
       'https://www.linkedin.com/in/sarthak-gargav-6a95a42b7?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    image: '/media/leader-sarthak.jpg',
+    image: '/media/leader-sarthak.webp',
   },
   {
     id: 'lead-coprime',
@@ -377,7 +377,7 @@ export const CURRENT_LEADERS: LeaderMember[] = [
     bio: 'Curates photography guidelines, hosts campus photowalks, and supervises exhibition curation entries.',
     instagram: 'https://www.instagram.com/anugyajhaaaa',
     linkedin: 'https://www.linkedin.com/in/anugya-jha-ba4a02342',
-    image: '/media/leader-anugya.jpg',
+    image: '/media/leader-anugya.webp',
   },
   {
     id: 'lead-chief',
@@ -405,7 +405,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     email: 'namansable140@gmail.com',
     instagram: 'https://www.instagram.com/mai_nikkuuuuu?stkn=MWpybjlhN2djb3l5eA==',
     badges: ['Verified Crew', 'Exhibition Curator'],
-  image: '/media/crew-namansable140.jpg'
+  image: '/media/crew-namansable140.webp'
   },
   {
     id: 'c02',
@@ -420,7 +420,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     linkedin:
       'https://www.linkedin.com/in/aman-yadav-393343363?utm_source=share_via&utm_content=profile&utm_medium=member_ios',
     badges: ['Verified Crew'],
-    image: '/media/crew-ay6674144.jpg',
+    image: '/media/crew-ay6674144.webp',
   },
   {
     id: 'c11',
@@ -434,7 +434,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     instagram: 'https://www.instagram.com/capturebyoshine?cnvx=bmd0YTkxMXUzZ3Zp',
     portfolio: 'https://drive.google.com/drive/folders/1ebxNKQj9Oddi9siAorvuCQLVOvT7mvE2',
     badges: ['Verified Crew'],
-    image: '/media/crew-oshinenoriya.jpg',
+    image: '/media/crew-oshinenoriya.webp',
   },
   {
     id: 'c03',
@@ -448,7 +448,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     instagram: 'https://www.instagram.com/its.cm.parihar',
     linkedin: 'https://www.linkedin.com/in/chandra-mohan-parihar-',
     badges: ['Verified Crew'],
-    image: '/media/crew-pariharchandramohan14906.jpg',
+    image: '/media/crew-pariharchandramohan14906.webp',
   },
   {
     id: 'c05',
@@ -463,7 +463,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     linkedin: 'https://www.linkedin.com/in/jaywardhan-singh-thakur-990a9227a',
     portfolio: 'https://drive.google.com/file/d/1367xy-RdRo9egxJurZHSOiZHORapNXTH/view?usp=drivesdk',
     badges: ['Verified Crew'],
-    image: '/media/crew-thakurjaywardhansingh.jpg',
+    image: '/media/crew-thakurjaywardhansingh.webp',
   },
   {
     id: 'c06',
@@ -477,7 +477,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     instagram: 'https://www.instagram.com/_shivang_000',
     linkedin: 'https://www.linkedin.com/in/shivang-ahirwar-b634ba3b7',
     badges: ['Verified Crew'],
-    image: '/media/crew-shivangahirwar1.jpg',
+    image: '/media/crew-shivangahirwar1.webp',
   },
   {
     id: 'c07',
@@ -492,7 +492,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     portfolioIg: 'https://www.instagram.com/vgclicks_04?hvrq=MXNob3JheGwxcTB0ZA==',
     pinterest: 'https://pin.it/3osoeD2jY',
     badges: ['Verified Crew'],
-    image: '/media/crew-vishalgurjar11111111.jpg',
+    image: '/media/crew-vishalgurjar11111111.webp',
   },
   {
     id: 'c08',
@@ -506,7 +506,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     instagram: 'https://www.instagram.com/shivologyzz',
     linkedin: 'https://www.linkedin.com/in/shivam-kumar-dubey-244206378',
     badges: ['Verified Crew'],
-    image: '/media/crew-shivamofficial8001.jpg',
+    image: '/media/crew-shivamofficial8001.webp',
   },
   {
     id: 'c09',
@@ -520,7 +520,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     instagram: 'https://www.instagram.com/ghratika_19',
     linkedin: 'https://www.linkedin.com/in/ghratika-bopche-59642a385',
     badges: ['Verified Crew'],
-    image: '/media/crew-ghratikabopche198.jpg',
+    image: '/media/crew-ghratikabopche198.webp',
   },
   {
     id: 'c10',
@@ -535,7 +535,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     linkedin: 'https://www.linkedin.com/in/tushar-ambastha-909019330',
     portfolio: 'https://tusharambastha.github.io/portfolio/',
     badges: ['Verified Crew'],
-    image: '/media/crew-ambasthatushar.jpg',
+    image: '/media/crew-ambasthatushar.webp',
   },
   {
     id: 'c04',
@@ -549,7 +549,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     instagram: 'https://www.instagram.com/pocket.lens_dairy',
     linkedin: 'https://www.linkedin.com/in/anvesha-shrivastava-861987303',
     badges: ['Verified Crew'],
-    image: '/media/crew-anveshakhushi1455.jpg',
+    image: '/media/crew-anveshakhushi1455.webp',
   },
   {
     id: 'c12',
@@ -562,7 +562,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     email: 'sarthaksatpute2007@gmail.com',
     instagram: 'https://www.instagram.com/clickwithsarthak?bqrl=MTZqczA2c3VnemEyOQ==',
     badges: ['Verified Crew'],
-    image: '/media/crew-sarthaksatpute2007.jpg',
+    image: '/media/crew-sarthaksatpute2007.webp',
   },
   {
     "id": "c13",
@@ -578,7 +578,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-ayush.jpg',
+    image: '/media/crew-ayush.webp',
   },
   {
     "id": "c14",
@@ -594,7 +594,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-naman1812006.jpg',
+    image: '/media/crew-naman1812006.webp',
   },
   {
     "id": "c15",
@@ -609,7 +609,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-shreyansh440.jpg',
+    image: '/media/crew-shreyansh440.webp',
   },
   {
     "id": "c16",
@@ -625,7 +625,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-anshitaanshi11.jpg',
+    image: '/media/crew-anshitaanshi11.webp',
   },
   {
     "id": "c17",
@@ -641,7 +641,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-khiljanhavi.jpg',
+    image: '/media/crew-khiljanhavi.webp',
   },
   {
     "id": "c18",
@@ -656,7 +656,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-lakshyakalbhor7.jpg',
+    image: '/media/crew-lakshyakalbhor7.webp',
   },
   {
     "id": "c19",
@@ -670,7 +670,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-anyajain1812.jpg',
+    image: '/media/crew-anyajain1812.webp',
   },
   {
     "id": "c20",
@@ -685,7 +685,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-shubhvishwakarma789.jpg',
+    image: '/media/crew-shubhvishwakarma789.webp',
   },
   {
     "id": "c21",
@@ -699,7 +699,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-nemaa593.jpg',
+    image: '/media/crew-nemaa593.webp',
   },
   {
     "id": "c22",
@@ -714,7 +714,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-bshantanu48.jpg',
+    image: '/media/crew-bshantanu48.webp',
   },
   {
     "id": "c23",
@@ -730,7 +730,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-visheshsahu123s.jpg',
+    image: '/media/crew-visheshsahu123s.webp',
   },
   {
     "id": "c24",
@@ -747,7 +747,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-anujchoudharyac007.jpg',
+    image: '/media/crew-anujchoudharyac007.webp',
   },
   {
     "id": "c25",
@@ -763,7 +763,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-gourirai11052007.jpg',
+    image: '/media/crew-gourirai11052007.webp',
   },
   {
     "id": "c26",
@@ -779,7 +779,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-rahul47in.jpg',
+    image: '/media/crew-rahul47in.webp',
   },
   {
     "id": "c27",
@@ -793,7 +793,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-prishapandey1601.jpg',
+    image: '/media/crew-prishapandey1601.webp',
   },
   {
     "id": "c28",
@@ -809,7 +809,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-abhayraj0014.jpg',
+    image: '/media/crew-abhayraj0014.webp',
   },
   {
     "id": "c29",
@@ -825,7 +825,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-poorvavyas22.jpg',
+    image: '/media/crew-poorvavyas22.webp',
   },
   {
     "id": "c30",
@@ -839,7 +839,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-meetutripathi670.jpg',
+    image: '/media/crew-meetutripathi670.webp',
   },
   {
     "id": "c31",
@@ -854,7 +854,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-nyalikachhabda04.jpg',
+    image: '/media/crew-nyalikachhabda04.webp',
     imagePosition: '55% 25%',
   },
   {
@@ -870,7 +870,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-arunrajput9165.jpg',
+    image: '/media/crew-arunrajput9165.webp',
   },
   {
     "id": "c33",
@@ -885,7 +885,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-ayushgupta10205.jpg',
+    image: '/media/crew-ayushgupta10205.webp',
   },
   {
     "id": "c34",
@@ -899,7 +899,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-shivg1208.jpg',
+    image: '/media/crew-shivg1208.webp',
   },
   {
     "id": "c35",
@@ -915,7 +915,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-vermaaryan4803.jpg',
+    image: '/media/crew-vermaaryan4803.webp',
   },
   {
     "id": "c36",
@@ -930,7 +930,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-abhishekmourya2103.jpg',
+    image: '/media/crew-abhishekmourya2103.webp',
   },
   {
     "id": "c37",
@@ -945,7 +945,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-sanidhyagupta1500.jpg',
+    image: '/media/crew-sanidhyagupta1500.webp',
     imagePosition: '50% 15%',
     imageScale: 1.85,
   },
@@ -963,7 +963,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-bhoomirathoresjc.jpg',
+    image: '/media/crew-bhoomirathoresjc.webp',
   },
   {
     "id": "c39",
@@ -979,7 +979,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-mynameisnazim9977.jpg",
+    "image": "/media/crew-mynameisnazim9977.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -996,7 +996,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-lukeshdocm2026.jpg',
+    image: '/media/crew-lukeshdocm2026.webp',
   },
   {
     "id": "c41",
@@ -1011,7 +1011,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-hasanimam03565.jpg',
+    image: '/media/crew-hasanimam03565.webp',
   },
   {
     "id": "c42",
@@ -1026,7 +1026,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    image: '/media/crew-khushichauhan083.jpg',
+    image: '/media/crew-khushichauhan083.webp',
     imagePosition: '43% 56%',
     imageScale: 1.55,
   },
@@ -1043,7 +1043,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-richaldongre12.jpg",
+    "image": "/media/crew-richaldongre12.webp",
     "imagePosition": "50% 25%"
   }
 ,
@@ -1059,7 +1059,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-himanshsrma1313.jpg",
+    "image": "/media/crew-himanshsrma1313.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1076,7 +1076,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-dangiwal7.jpg",
+    "image": "/media/crew-dangiwal7.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1092,7 +1092,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-sushilanand411.jpg",
+    "image": "/media/crew-sushilanand411.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1108,7 +1108,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-anshikasinghbaghel41.jpg",
+    "image": "/media/crew-anshikasinghbaghel41.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1124,7 +1124,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-paliharshita04.jpg",
+    "image": "/media/crew-paliharshita04.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1140,7 +1140,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-chaitanya98266.jpg",
+    "image": "/media/crew-chaitanya98266.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1156,7 +1156,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-nikhilgawande051.jpg",
+    "image": "/media/crew-nikhilgawande051.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1172,7 +1172,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-sharmapankaj9575.jpg",
+    "image": "/media/crew-sharmapankaj9575.webp",
     "imagePosition": "50% 25%"
   },
   {
@@ -1189,7 +1189,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "badges": [
       "Verified Crew"
     ],
-    "image": "/media/crew-deepakjoshi0990.jpg",
+    "image": "/media/crew-deepakjoshi0990.webp",
     "imagePosition": "50% 25%"
   }
 ];
@@ -1205,7 +1205,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     instagram: 'https://www.instagram.com/sirffdev?igsh=MWJwbm9rejk3M3prNg==',
     linkedin:
       'https://www.linkedin.com/in/dev-bhagat-386a27281?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    image: '/media/alum-dev.jpg',
+    image: '/media/alum-dev.webp',
   },
   {
     id: 'al-25-2',
@@ -1216,7 +1216,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     instagram: 'https://www.instagram.com/_thecurlylens_?igsh=MWNjZ2w2dDRrd21naA==',
     linkedin:
       'https://www.linkedin.com/in/vaishnavi-shukla-b623ab290?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    image: '/media/alum-vaishnavi.jpg',
+    image: '/media/alum-vaishnavi.webp',
   },
   {
     id: 'al-25-3',
@@ -1227,7 +1227,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     instagram: 'https://www.instagram.com/_anshhulerror404_?igsh=MWczdXQ0MXJ2MTV0YQ==',
     linkedin:
       'https://www.linkedin.com/in/anshul-kushwaha-771430295?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    image: '/media/alum-anshul.jpg',
+    image: '/media/alum-anshul.webp',
   },
   {
     id: 'al-25-4',
@@ -1238,7 +1238,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     instagram: 'https://www.instagram.com/theshutterbug_devashish?igsh=N2EybmJyNm44MWNw',
     linkedin:
       'https://www.linkedin.com/in/devashish-j-2512a7216?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    image: '/media/alum-devashish.jpg',
+    image: '/media/alum-devashish.webp',
   },
   {
     id: 'al-25-5',
@@ -1249,7 +1249,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     instagram: 'https://www.instagram.com/_ompachori?igsh=anlxb2E3aGlpeWZ2',
     linkedin:
       'https://www.linkedin.com/in/om-pachori-b30b703b2?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    image: '/media/alum-om.jpg',
+    image: '/media/alum-om.webp',
   },
   {
     id: 'al-25-6',
@@ -1260,7 +1260,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     instagram: 'https://www.instagram.com/mai.premraj?igsh=MWJ2MW50eGd5ZWo2bQ==',
     linkedin:
       'https://www.linkedin.com/in/maipremraj?utm_source=share_via&utm_content=profile&utm_medium=member_android',
-    image: '/media/alum-prem.jpg',
+    image: '/media/alum-prem.webp',
   },
   // Tenure 2024-2025
   {
@@ -1270,7 +1270,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     pastRole: 'Ex Prime',
     currentProfession: 'Cinematographer & Creative Producer',
     instagram: 'https://www.instagram.com/theshivanshyadav?igsh=MW50cmR3Zm03OGQ2aQ==',
-    image: '/media/alum-shivansh.jpg',
+    image: '/media/alum-shivansh.webp',
   },
   {
     id: 'al-24-2',
@@ -1279,7 +1279,7 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     pastRole: 'Ex Co Prime',
     currentProfession: 'Visual Designer & Media Strategist',
     instagram: 'https://www.instagram.com/shrey.draft?igsh=MXV3a2FoMTVmbXh5Ng==',
-    image: '/media/alum-shrey.jpg',
+    image: '/media/alum-shrey.webp',
   },
   // Tenure 2023-2024
   {
@@ -1313,7 +1313,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.8',
     shutter: '1/250s',
     iso: 'ISO 400',
-    image: '/media/winner-01.jpg',
+    image: '/media/winner-01.webp',
   },
   {
     id: 'win-02',
@@ -1329,7 +1329,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/5.6',
     shutter: '1/320s',
     iso: 'ISO 200',
-    image: '/media/winner-02.jpg',
+    image: '/media/winner-02.webp',
   },
   {
     id: 'win-03',
@@ -1345,7 +1345,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/5.6',
     shutter: '1/1000s',
     iso: 'ISO 400',
-    image: '/media/winner-03.jpg',
+    image: '/media/winner-03.webp',
   },
   {
     id: 'win-04',
@@ -1361,7 +1361,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/4.0',
     shutter: '1/500s',
     iso: 'ISO 200',
-    image: '/media/winner-04.jpg',
+    image: '/media/winner-04.webp',
   },
   {
     id: 'win-05',
@@ -1377,7 +1377,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/6.3',
     shutter: '1/640s',
     iso: 'ISO 100',
-    image: '/media/winner-05.jpg',
+    image: '/media/winner-05.webp',
   },
   {
     id: 'win-06',
@@ -1393,7 +1393,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/8.0',
     shutter: '1/800s',
     iso: 'ISO 100',
-    image: '/media/winner-06.jpg',
+    image: '/media/winner-06.webp',
   },
   {
     id: 'win-07',
@@ -1409,7 +1409,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/5.6',
     shutter: '1/400s',
     iso: 'ISO 200',
-    image: '/media/winner-07.jpg',
+    image: '/media/winner-07.webp',
   },
   {
     id: 'win-08',
@@ -1425,7 +1425,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.0',
     shutter: '1/160s',
     iso: 'ISO 1600',
-    image: '/media/winner-08.jpg',
+    image: '/media/winner-08.webp',
   },
   {
     id: 'g01',
@@ -1441,7 +1441,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.0',
     shutter: '1/640s',
     iso: 'ISO 1600',
-    image: '/media/concert1.jpg',
+    image: '/media/concert1.webp',
   },
   {
     id: 'g02',
@@ -1457,7 +1457,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.0',
     shutter: '1/250s',
     iso: 'ISO 800',
-    image: '/media/event1.jpg',
+    image: '/media/event1.webp',
   },
   {
     id: 'g03',
@@ -1473,7 +1473,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.2',
     shutter: '1/48s (180°)',
     iso: 'ISO 800',
-    image: '/media/cinema1.jpg',
+    image: '/media/cinema1.webp',
   },
   {
     id: 'g04',
@@ -1489,7 +1489,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/5.6',
     shutter: '1/500s',
     iso: 'ISO 200',
-    image: '/media/arch2.jpg',
+    image: '/media/arch2.webp',
   },
   {
     id: 'g05',
@@ -1505,7 +1505,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.8',
     shutter: '1/400s',
     iso: 'ISO 2500',
-    image: '/media/concert2.jpg',
+    image: '/media/concert2.webp',
   },
   {
     id: 'g06',
@@ -1521,7 +1521,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/5.6',
     shutter: '1/320s',
     iso: 'ISO 200',
-    image: '/media/nature1.jpg',
+    image: '/media/nature1.webp',
   },
   {
     id: 'g07',
@@ -1537,7 +1537,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/8.0',
     shutter: '1/1000s',
     iso: 'ISO 100',
-    image: '/media/arch1.jpg',
+    image: '/media/arch1.webp',
   },
   {
     id: 'g08',
@@ -1553,7 +1553,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/1.8',
     shutter: '1/125s',
     iso: 'ISO 1600',
-    image: '/media/darkroom.jpg',
+    image: '/media/darkroom.webp',
   },
   {
     id: 'g09',
@@ -1569,7 +1569,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.0',
     shutter: '1/125s',
     iso: 'ISO 800',
-    image: '/media/street1.jpg',
+    image: '/media/street1.webp',
   },
   {
     id: 'g10',
@@ -1585,7 +1585,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/1.8',
     shutter: '1/500s',
     iso: 'ISO 250',
-    image: '/media/portrait1.jpg',
+    image: '/media/portrait1.webp',
   },
   {
     id: 'g11',
@@ -1601,7 +1601,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.8',
     shutter: '1/80s',
     iso: 'ISO 1600',
-    image: '/media/street2.jpg',
+    image: '/media/street2.webp',
   },
   {
     id: 'g12',
@@ -1617,7 +1617,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.8',
     shutter: '1/320s',
     iso: 'ISO 2000',
-    image: '/media/event2.jpg',
+    image: '/media/event2.webp',
   },
   {
     id: 'g13',
@@ -1633,7 +1633,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.0',
     shutter: '1/250s',
     iso: 'ISO 400',
-    image: '/media/street3.jpg',
+    image: '/media/street3.webp',
   },
   {
     id: 'g14',
@@ -1649,7 +1649,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/2.0',
     shutter: '1/48s',
     iso: 'ISO 400',
-    image: '/media/portrait2.jpg',
+    image: '/media/portrait2.webp',
   },
   {
     id: 'g15',
@@ -1665,7 +1665,7 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/4.0',
     shutter: '1/160s',
     iso: 'ISO 400',
-    image: '/media/macro1.jpg',
+    image: '/media/macro1.webp',
   },
   {
     id: 'g16',
@@ -1681,6 +1681,6 @@ export const GALLERY_FRAMES: GalleryFrame[] = [
     aperture: 'f/11',
     shutter: '2.5s',
     iso: 'ISO 100',
-    image: '/media/nature2.jpg',
+    image: '/media/nature2.webp',
   },
 ];

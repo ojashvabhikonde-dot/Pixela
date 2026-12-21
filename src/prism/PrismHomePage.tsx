@@ -26,15 +26,15 @@ const EV_STEPS = [-2, -1, 0, 1, 2] as const;
 
 const DNA_MEDIA = [
   {
-    image: '/media/street1.jpg',
+    image: '/media/street1.webp',
     caption: '01 // AUTHENTIC VISION · UNSCRIPTED STREET FRAMING',
   },
   {
-    image: '/media/cinema1.jpg',
+    image: '/media/cinema1.webp',
     caption: '02 // TECHNICAL PRECISION · OPTICS & 24FPS MOTION',
   },
   {
-    image: '/media/nature1.jpg',
+    image: '/media/nature1.webp',
     caption: '03 // SHARED GROWTH · MANUABHAN TEKRI EXPEDITION',
   },
 ];
@@ -264,7 +264,7 @@ export default function PrismHomePage() {
                     >
                       <div className="relative aspect-[16/10] rounded-xl overflow-hidden border border-white/10">
                         <img
-                          src="/media/shutter-stories-team.jpg"
+                          src="/media/shutter-stories-team.webp"
                           alt="Shutter Stories Photography Exhibition"
                           className="w-full h-full object-cover"
                         />

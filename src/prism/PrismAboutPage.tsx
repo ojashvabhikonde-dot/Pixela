@@ -61,17 +61,17 @@ export default function PrismAboutPage() {
 
         <div className="lg:col-span-6 grid grid-cols-2 gap-4">
           <img
-            src="/media/pixela-emblem.jpg"
+            src="/media/pixela-emblem.webp"
             alt="Pixela Photography Club emblem — Behind the Glass"
             className="col-span-2 aspect-[618/580] w-full object-contain bg-[#09090c] rounded-2xl border border-white/10"
           />
           <img
-            src="/media/camera1.jpg"
+            src="/media/camera1.webp"
             alt="Camera heritage"
             className="aspect-[4/3] w-full object-cover rounded-2xl border border-white/10"
           />
           <img
-            src="/media/camera2.jpg"
+            src="/media/camera2.webp"
             alt="35mm optics"
             className="aspect-[4/3] w-full object-cover rounded-2xl border border-white/10"
           />
