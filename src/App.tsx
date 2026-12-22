@@ -1,22 +1,23 @@
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useScroll, useSpring } from 'framer-motion';
 import { ThemeProvider, useUiTheme } from './context/ThemeContext';
-import ThreeLensCanvas from './components/ThreeLensCanvas';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import HomePage from './pages/HomePage';
-import AboutPage from './pages/AboutPage';
-import LeadershipPage from './pages/LeadershipPage';
-import GalleryPage from './pages/GalleryPage';
-import ContactPage from './pages/ContactPage';
 import PrismNavbar from './prism/PrismNavbar';
 import PrismFooter from './prism/PrismFooter';
 import PrismHomePage from './prism/PrismHomePage';
-import PrismAboutPage from './prism/PrismAboutPage';
-import PrismLeadershipPage from './prism/PrismLeadershipPage';
-import PrismGalleryPage from './prism/PrismGalleryPage';
-import PrismContactPage from './prism/PrismContactPage';
+
+const ThreeLensCanvas = lazy(() => import('./components/ThreeLensCanvas'));
+const HomePage = lazy(() => import('./pages/HomePage'));
+const AboutPage = lazy(() => import('./pages/AboutPage'));
+const LeadershipPage = lazy(() => import('./pages/LeadershipPage'));
+const GalleryPage = lazy(() => import('./pages/GalleryPage'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
+const PrismAboutPage = lazy(() => import('./prism/PrismAboutPage'));
+const PrismLeadershipPage = lazy(() => import('./prism/PrismLeadershipPage'));
+const PrismGalleryPage = lazy(() => import('./prism/PrismGalleryPage'));
+const PrismContactPage = lazy(() => import('./prism/PrismContactPage'));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -52,11 +53,14 @@ function AppShell() {
       )}
 
       {/* Interactive 3D Three.js Camera Lens & Bokeh Backdrop */}
-      <ThreeLensCanvas uiMode={uiMode} />
+      <Suspense fallback={null}>
+        <ThreeLensCanvas uiMode={uiMode} />
+      </Suspense>
 
       {isPrism ? <PrismNavbar /> : <Navbar />}
 
       <AnimatePresence mode="wait">
+        <Suspense fallback={<div className="min-h-[60vh]" />}>
         <motion.main
           key={`${uiMode}-${location.pathname}`}
           initial={{ opacity: 0 }}
@@ -89,6 +93,7 @@ function AppShell() {
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </motion.main>
+        </Suspense>
       </AnimatePresence>
 
       {isPrism ? <PrismFooter /> : <Footer />}
