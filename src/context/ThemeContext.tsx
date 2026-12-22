@@ -16,9 +16,9 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const [uiMode, setUiModeState] = useState<UiMode>(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY);
-      return saved === 'prism' ? 'prism' : 'darkroom';
+      return saved === 'darkroom' ? 'darkroom' : 'prism';
     } catch {
-      return 'darkroom';
+      return 'prism';
     }
   });
 

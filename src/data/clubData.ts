@@ -1281,6 +1281,15 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     instagram: 'https://www.instagram.com/shrey.draft?igsh=MXV3a2FoMTVmbXh5Ng==',
     image: '/media/alum-shrey.webp',
   },
+  {
+    id: 'al-24-3',
+    name: 'Shivansh Rajak',
+    tenure: '2024–2025',
+    pastRole: 'Ex Chief',
+    currentProfession: 'Photographer & Visual Storyteller',
+    instagram: 'https://www.instagram.com/shotbyshivansh_?gwpx=MThvZDFocm1qcnNqeA==',
+    image: '/media/alumni-shivansh-rajak.webp',
+  },
   // Tenure 2023-2024
   {
     id: 'al-23-1',
@@ -1288,6 +1297,8 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     tenure: '2023–2024',
     pastRole: 'Ex Prime',
     currentProfession: 'Founder & Creative Director',
+    instagram: 'https://www.instagram.com/ishuyadvv?hvrq=MWI3d3JldGJ6a3ZjOQ==',
+    image: '/media/alumni-ishu-yadav.webp',
   },
   {
     id: 'al-23-2',
@@ -1295,6 +1306,8 @@ export const ALUMNI_LEADERS: AlumniLeader[] = [
     tenure: '2023–2024',
     pastRole: 'Ex Co Prime',
     currentProfession: 'Media Consultant & Visual Artist',
+    instagram: 'https://www.instagram.com/gourav7509?hvrq=MWdtaWY3eWRhenhmbw==',
+    image: '/media/alumni-gourav-choudhary.webp',
   },
 ];
 
