@@ -550,6 +550,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     linkedin: 'https://www.linkedin.com/in/anvesha-shrivastava-861987303',
     badges: ['Verified Crew'],
     image: '/media/crew-anveshakhushi1455.webp',
+    imagePosition: '50% 25%',
   },
   {
     id: 'c12',

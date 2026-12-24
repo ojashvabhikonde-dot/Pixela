@@ -66,6 +66,10 @@ export default function PrismFooter() {
           <span>Pixela Photography Club · {CLUB_META.institution}</span>
           <span>Behind the Glass · Prism UI</span>
         </div>
+
+        <div className="pt-4 text-center text-[10px] tracking-[0.25em] uppercase text-white/25 select-none">
+          PIXELA · BEHIND THE GLASS · CRAFTED BY OJASHVA BHIKONDE
+        </div>
       </div>
     </footer>
   );

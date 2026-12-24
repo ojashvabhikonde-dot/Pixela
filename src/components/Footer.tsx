@@ -102,6 +102,10 @@ export default function Footer() {
           <span>PIXELA PHOTOGRAPHY CLUB · ORIENTAL GROUP OF INSTITUTES (OIST), BHOPAL</span>
           <span>BEHIND THE GLASS · {CLUB_META.foundedLabel}</span>
         </div>
+
+        <div className="pt-4 text-center font-mono-exif text-[10px] tracking-[0.25em] uppercase text-[#f2efe9]/25 select-none">
+          PIXELA · BEHIND THE GLASS · CRAFTED BY OJASHVA BHIKONDE
+        </div>
       </div>
     </footer>
   );
