@@ -62,13 +62,19 @@ export default function PrismFooter() {
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row justify-between gap-2 text-xs text-zinc-500">
-          <span>Pixela Photography Club · {CLUB_META.institution}</span>
-          <span>Behind the Glass · Prism UI</span>
-        </div>
-
-        <div className="pt-4 text-center text-[10px] tracking-[0.25em] uppercase text-white/25 select-none">
-          PIXELA · BEHIND THE GLASS · CRAFTED BY OJASHVA BHIKONDE
+        <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-zinc-500">
+          <span>© 2026 Pixela Photography Club. Behind the Glass.</span>
+          <span>
+            Designed by{' '}
+            <a
+              href="https://portfolio-ojashva.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="font-mono font-semibold bg-gradient-to-r from-rose-400 via-pink-400 to-amber-300 bg-clip-text text-transparent hover:opacity-90 transition-opacity"
+            >
+              Ojashva Bhikonde
+            </a>
+          </span>
         </div>
       </div>
     </footer>

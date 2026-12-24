@@ -99,12 +99,18 @@ export default function Footer() {
         </div>
 
         <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono-exif text-[11px] uppercase tracking-[0.16em] text-[#6e6a61]">
-          <span>PIXELA PHOTOGRAPHY CLUB · ORIENTAL GROUP OF INSTITUTES (OIST), BHOPAL</span>
-          <span>BEHIND THE GLASS · {CLUB_META.foundedLabel}</span>
-        </div>
-
-        <div className="pt-4 text-center font-mono-exif text-[10px] tracking-[0.25em] uppercase text-[#f2efe9]/25 select-none">
-          PIXELA · BEHIND THE GLASS · CRAFTED BY OJASHVA BHIKONDE
+          <span>© 2026 Pixela Photography Club. Behind the Glass.</span>
+          <span className="normal-case tracking-normal text-xs text-[#8a857c]">
+            Designed by{' '}
+            <a
+              href="https://portfolio-ojashva.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="font-mono-exif font-semibold bg-gradient-to-r from-rose-400 via-pink-400 to-amber-300 bg-clip-text text-transparent hover:opacity-90 transition-opacity"
+            >
+              Ojashva Bhikonde
+            </a>
+          </span>
         </div>
       </div>
     </footer>
