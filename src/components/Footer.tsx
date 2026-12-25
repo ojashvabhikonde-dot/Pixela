@@ -98,7 +98,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="pt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 font-mono-exif text-[11px] uppercase tracking-[0.16em] text-[#6e6a61]">
+        <div className="pt-8 flex flex-col items-center text-center sm:flex-row sm:items-center sm:justify-between sm:text-left gap-3 font-mono-exif text-[11px] uppercase tracking-[0.14em] text-[#6e6a61]">
           <span>© 2026 Pixela Photography Club. Behind the Glass.</span>
           <span className="normal-case tracking-normal text-xs text-[#8a857c]">
             Designed by{' '}

@@ -128,7 +128,7 @@ export default function PrismGalleryPage() {
               : `No frames matched "${query}".`}
           </div>
         ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="columns-1 sm:columns-2 lg:columns-3 gap-6 space-y-6">
             {visibleFrames.map((frame, idx) => {
               const isPicked = selects.includes(frame.id);
               return (
@@ -139,14 +139,15 @@ export default function PrismGalleryPage() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.3 }}
                   onClick={() => setLightboxIdx(idx)}
-                  className="group rounded-2xl bg-white/[0.03] border border-white/10 overflow-hidden cursor-pointer hover:border-indigo-400/60 transition-colors"
+                  className="break-inside-avoid mb-6 group rounded-2xl bg-white/[0.03] border border-white/10 overflow-hidden cursor-pointer hover:border-indigo-400/60 transition-colors"
                 >
-                  <div className="relative aspect-[4/3] overflow-hidden">
+                  <div className="relative overflow-hidden">
                     <img
                       src={frame.image}
                       alt={frame.title}
                       loading="lazy"
-                      className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      decoding="async"
+                      className="w-full h-auto block transition-transform duration-500 group-hover:scale-105"
                     />
                     <button
                       type="button"

@@ -62,7 +62,7 @@ export default function PrismFooter() {
           </div>
         </div>
 
-        <div className="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-zinc-500">
+        <div className="pt-6 flex flex-col items-center text-center sm:flex-row sm:items-center sm:justify-between sm:text-left gap-2.5 text-xs text-zinc-500">
           <span>© 2026 Pixela Photography Club. Behind the Glass.</span>
           <span>
             Designed by{' '}
