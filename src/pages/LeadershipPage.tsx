@@ -510,7 +510,6 @@ export default function LeadershipPage() {
                             </h4>
                             <Award className="w-3.5 h-3.5 text-[#9b550e] shrink-0" />
                           </div>
-                          <p className="text-xs text-[#3d3a34]">{alum.currentProfession}</p>
                         </div>
                       </div>
 

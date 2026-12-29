@@ -26,15 +26,15 @@ const EV_STEPS = [-2, -1, 0, 1, 2] as const;
 
 const DNA_MEDIA = [
   {
-    image: '/media/street1.webp',
+    image: '/media/dna-01.webp',
     caption: '01 // AUTHENTIC VISION · UNSCRIPTED STREET FRAMING',
   },
   {
-    image: '/media/cinema1.webp',
+    image: '/media/dna-02.webp',
     caption: '02 // TECHNICAL PRECISION · OPTICS & 24FPS MOTION',
   },
   {
-    image: '/media/nature1.webp',
+    image: '/media/dna-03.webp',
     caption: '03 // SHARED GROWTH · MANUABHAN TEKRI EXPEDITION',
   },
 ];

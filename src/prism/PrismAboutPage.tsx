@@ -27,7 +27,7 @@ export default function PrismAboutPage() {
         </p>
       </section>
 
-      <section className="max-w-7xl mx-auto px-4 sm:px-8 py-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center border-b border-white/10">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 py-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start border-b border-white/10">
         <div className="lg:col-span-6 space-y-4">
           <h2 className="font-syne font-bold text-3xl">Who Started &amp; Who Manages</h2>
           <p className="text-sm sm:text-base text-zinc-300 leading-relaxed">
@@ -59,21 +59,11 @@ export default function PrismAboutPage() {
           </div>
         </div>
 
-        <div className="lg:col-span-6 grid grid-cols-2 gap-4">
+        <div className="lg:col-span-6">
           <img
             src="/media/pixela-emblem.webp"
             alt="Pixela Photography Club emblem — Behind the Glass"
-            className="col-span-2 aspect-[618/580] w-full object-contain bg-[#09090c] rounded-2xl border border-white/10"
-          />
-          <img
-            src="/media/camera1.webp"
-            alt="Camera heritage"
-            className="aspect-[4/3] w-full object-cover rounded-2xl border border-white/10"
-          />
-          <img
-            src="/media/camera2.webp"
-            alt="35mm optics"
-            className="aspect-[4/3] w-full object-cover rounded-2xl border border-white/10"
+            className="aspect-[618/580] w-full object-contain bg-[#09090c] rounded-2xl border border-white/10"
           />
         </div>
       </section>

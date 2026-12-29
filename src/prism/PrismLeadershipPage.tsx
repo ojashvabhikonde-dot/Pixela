@@ -443,7 +443,6 @@ export default function PrismLeadershipPage() {
                             <h4 className="font-syne font-bold text-base truncate">
                               {alum.name}
                             </h4>
-                            <p className="text-xs text-zinc-400">{alum.currentProfession}</p>
                           </div>
                         </div>
                         {(alum.instagram || alum.linkedin) && (
