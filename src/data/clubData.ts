@@ -94,10 +94,10 @@ export interface GalleryFrame {
   frameNumber: string;
   title: string;
   category:
-    | 'Shutter Stories Winners'
-    | 'Crew Clicks'
-    | 'Event Coverage'
-    | 'Cinematography';
+  | 'Shutter Stories Winners'
+  | 'Crew Clicks'
+  | 'Event Coverage'
+  | 'Cinematography';
   photographer: string;
   unit: string;
   eventOrPlace: string;
@@ -363,7 +363,7 @@ export const CURRENT_LEADERS: LeaderMember[] = [
     roleTitle: 'Prime',
     name: 'Sarthak Gargav',
     skills: 'Cinematography · Lightroom · Direction',
-    bio: 'Oversees overall club operations, sets equipment standards, and directs visual aftermovies for prime college events.',
+    bio: 'Capturing moments, before you think😌✌🏻.',
     instagram: 'https://www.instagram.com/shuttterbugg_?igsh=MTQ1aXh4Z2I3eWd6Zw==',
     linkedin:
       'https://www.linkedin.com/in/sarthak-gargav-6a95a42b7?utm_source=share_via&utm_content=profile&utm_medium=member_android',
@@ -374,7 +374,7 @@ export const CURRENT_LEADERS: LeaderMember[] = [
     roleTitle: 'Co Prime',
     name: 'Anugya Jha',
     skills: 'Portraiture · Social Media · Curation',
-    bio: 'Curates photography guidelines, hosts campus photowalks, and supervises exhibition curation entries.',
+    bio: ' Too curious to stay in one lane.',
     instagram: 'https://www.instagram.com/anugyajhaaaa',
     linkedin: 'https://www.linkedin.com/in/anugya-jha-ba4a02342',
     image: '/media/leader-anugya.webp',
@@ -383,9 +383,9 @@ export const CURRENT_LEADERS: LeaderMember[] = [
     id: 'lead-chief',
     roleTitle: 'Chief',
     name: 'Ojashva Bhikonde',
-    skills: 'Photographer · Tech Guy · Event Planner',
-    bio: 'Directs full-stack web architectures, digital platform systems, and automated event booking workflows for Pixela.',
-    email: 'pixela@oriental.ac.in',
+    skills: 'Photographer · Developer ',
+    bio: '💻 Developer by passion, 📸 Photographer by heart.Building with code, capturing through a lens. 🚀',
+    email: 'ojashva.bhikonde@gmail.com',
     instagram: 'https://www.instagram.com/mr_ojashva?igsh=emwwdGl4M2Nxd21u',
     linkedin: 'https://www.linkedin.com/in/ojashva-bhikonde-947a48331',
     portfolio: 'https://portfolio-ojashva.vercel.app/',
@@ -405,7 +405,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     email: 'namansable140@gmail.com',
     instagram: 'https://www.instagram.com/mai_nikkuuuuu?stkn=MWpybjlhN2djb3l5eA==',
     badges: ['Verified Crew', 'Exhibition Curator'],
-  image: '/media/crew-namansable140.webp'
+    image: '/media/crew-namansable140.webp'
   },
   {
     id: 'c02',
@@ -1047,7 +1047,7 @@ export const CREW_MEMBERS: CrewMember[] = [
     "image": "/media/crew-richaldongre12.webp",
     "imagePosition": "50% 25%"
   }
-,
+  ,
   {
     "id": "c44",
     "code": "PX-44",
