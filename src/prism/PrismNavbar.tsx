@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
-import ThemeToggleButton from '../components/ThemeToggleButton';
 
 const LINKS = [
   { path: '/', label: 'HOME' },
@@ -54,7 +53,6 @@ export default function PrismNavbar() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <ThemeToggleButton compact />
 
           <button
             type="button"
