@@ -94,15 +94,15 @@ export default function PrismHomePage() {
             className="space-y-6"
           >
             {/* Giant PIXELA Brand Title */}
-            <div className="flex items-center gap-4 sm:gap-6">
-              <span className="w-3 sm:w-4 h-20 sm:h-32 lg:h-40 rounded-full bg-gradient-to-b from-cyan-400 via-indigo-400 to-rose-400 shrink-0" />
-              <p className="font-syne font-extrabold text-[clamp(4.5rem,14vw,13rem)] leading-[0.84] tracking-[0.1em] uppercase text-white [text-shadow:0_10px_42px_rgba(0,0,0,0.94)]">
+            <div className="flex items-center gap-4 sm:gap-5">
+              <span className="w-3 sm:w-3.5 h-16 sm:h-24 lg:h-32 rounded-full bg-gradient-to-b from-cyan-400 via-indigo-400 to-rose-400 shrink-0" />
+              <p className="font-syne font-extrabold text-7xl sm:text-9xl lg:text-[10rem] leading-[0.86] tracking-[0.14em] uppercase text-white [text-shadow:0_8px_36px_rgba(0,0,0,0.92)]">
                 PIXELA
               </p>
             </div>
 
             {/* Smaller Kinetic Subtitle — Solid + Hollow Stroked Cinema Glass */}
-            <h1 className="font-syne font-extrabold text-[clamp(2.8rem,7.8vw,6.25rem)] leading-[0.92] tracking-[0.04em] uppercase select-none">
+            <h1 className="font-syne font-extrabold text-[clamp(2.4rem,6.8vw,5.25rem)] leading-[0.94] tracking-[0.05em] uppercase select-none">
               <span className="text-white [text-shadow:0_6px_24px_rgba(0,0,0,0.9)]">
                 BEHIND THE{' '}
               </span>
