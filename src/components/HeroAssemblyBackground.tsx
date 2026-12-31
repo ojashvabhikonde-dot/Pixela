@@ -1,9 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { useMotionValue, useSpring } from 'framer-motion';
 
-const CLIP_START = 21.0;
-const CLIP_END_DEFAULT = 29.8;
-
 interface HeroAssemblyBackgroundProps {
   variant: 'darkroom' | 'prism';
   evBrightness?: number;
@@ -15,7 +12,7 @@ export default function HeroAssemblyBackground({
 }: HeroAssemblyBackgroundProps) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
 
-  // Pointer-tracked spotlight over the flying camera rig
+  // Pointer-tracked spotlight over the background video
   const ptrX = useMotionValue(50);
   const ptrY = useMotionValue(50);
   const smoothX = useSpring(ptrX, { stiffness: 120, damping: 24 });
@@ -46,50 +43,19 @@ export default function HeroAssemblyBackground({
     return () => window.removeEventListener('mousemove', onMove);
   }, [ptrX, ptrY]);
 
-  // Continuous, non-stop seamless loop strictly between 21s and 30s
   useEffect(() => {
     const vid = videoRef.current;
     if (!vid) return;
-
-    let rafId = 0;
-
-    const ensurePlayingLoop = () => {
-      const end = Math.min(30, vid.duration || CLIP_END_DEFAULT);
-      if (vid.readyState >= 1) {
-        if (vid.currentTime < CLIP_START || vid.currentTime >= end - 0.12) {
-          vid.currentTime = CLIP_START;
-        }
-        if (vid.paused) {
-          vid.play().catch(() => {});
-        }
-      }
-      rafId = requestAnimationFrame(ensurePlayingLoop);
-    };
-
-    const handleLoaded = () => {
-      vid.currentTime = CLIP_START;
-      vid.play().catch(() => {});
-    };
-
-    vid.addEventListener('loadedmetadata', handleLoaded);
-    if (vid.readyState >= 1) {
-      handleLoaded();
-    }
-    rafId = requestAnimationFrame(ensurePlayingLoop);
-
-    return () => {
-      vid.removeEventListener('loadedmetadata', handleLoaded);
-      cancelAnimationFrame(rafId);
-    };
+    vid.play().catch(() => {});
   }, []);
 
   return (
     <div className="absolute inset-0 z-0 overflow-hidden bg-black">
-      {/* Cropped slightly from top-left so bottom-right corner watermark is outside frame */}
       <video
         ref={videoRef}
-        src="/media/pixela-gear-assemble.mp4#t=21,30"
+        src="/media/hero-bg.mp4"
         autoPlay
+        loop
         muted
         playsInline
         preload="auto"
@@ -98,10 +64,10 @@ export default function HeroAssemblyBackground({
             ? `brightness(${evBrightness}) contrast(1.04)`
             : `brightness(${0.52 * evBrightness}) contrast(1.08)`,
         }}
-        className="w-full h-full object-cover object-center scale-[1.16] origin-[24%_24%] transition-[filter] duration-200"
+        className="w-full h-full object-cover object-top transition-[filter] duration-200"
       />
 
-      {/* Pointer-tracked Spotlight (transparent tint in Prism so video stays 100% visible) */}
+      {/* Pointer-tracked Spotlight */}
       <div
         aria-hidden="true"
         style={{
@@ -112,11 +78,10 @@ export default function HeroAssemblyBackground({
         className="absolute inset-0 pointer-events-none"
       />
 
-      {/* Bottom Contrast Vignette (Darkroom only) */}
       {!isPrism && (
         <div
           aria-hidden="true"
-          className="absolute inset-0 pointer-events-none bg-gradient-to-t from-[#0d0d0c] via-transparent to-[#0d0d0c]/80"
+          className="absolute inset-0 bg-gradient-to-b from-[#0d0d0c]/30 via-transparent to-[#0d0d0c]"
         />
       )}
     </div>

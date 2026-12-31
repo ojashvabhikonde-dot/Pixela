@@ -181,7 +181,7 @@ export default function PrismGalleryPage() {
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-indigo-500 to-blue-600 hover:from-indigo-400 hover:to-blue-500 text-white shadow-lg shadow-indigo-500/25 cursor-pointer transition-all"
             >
               <Upload className="w-3.5 h-3.5" />
-              <span>Upload (Crew)</span>
+              <span>Upload </span>
             </button>
           </div>
         </div>

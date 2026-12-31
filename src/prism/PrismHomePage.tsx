@@ -49,95 +49,103 @@ export default function PrismHomePage() {
   return (
     <div className="bg-[#070709] text-white">
       {/* HERO: PIXELA BEHIND THE GLASS + CONTINUOUS 21s-30s LOOPING CAMERA ASSEMBLY BG */}
-      <section className="relative min-h-[90vh] flex flex-col justify-between px-4 sm:px-8 pt-6 pb-6 overflow-hidden border-b border-white/10">
+      <section className="relative min-h-[calc(100svh-4rem)] flex flex-col justify-between px-4 sm:px-8 pt-6 pb-6 overflow-hidden border-b border-white/10">
         <HeroAssemblyBackground
           variant="prism"
           evBrightness={brightnessValue}
         />
 
-          {/* Top Viewfinder HUD */}
-          <div className="relative z-10 max-w-7xl w-full mx-auto flex items-center justify-between text-[11px] font-mono-exif tracking-widest text-zinc-400 pt-2">
-            <div className="flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-rose-500 animate-pulse" />
-              <span className="text-zinc-200 font-semibold">REC</span>
-              <span>4K 60FPS</span>
-            </div>
-            <div className="flex items-center gap-2.5">
-              <span>SD 128GB</span>
-              <span className="text-zinc-200">98%</span>
-              <BatteryCharging className="w-4 h-4 text-emerald-400" />
-            </div>
+        {/* Top Viewfinder HUD */}
+        <div className="relative z-10 max-w-7xl w-full mx-auto flex items-center justify-between text-[11px] font-mono-exif tracking-widest text-zinc-400 pt-2">
+          <div className="flex items-center gap-2">
+            <span className="w-2 h-2 rounded-full bg-rose-500 animate-pulse" />
+            <span className="text-zinc-200 font-semibold">REC</span>
+            <span>4K 60FPS</span>
           </div>
+          <div className="flex items-center gap-2.5">
+            <span>SD 128GB</span>
+            <span className="text-zinc-200">98%</span>
+            <BatteryCharging className="w-4 h-4 text-emerald-400" />
+          </div>
+        </div>
 
-          {/* Center Hero */}
-          <div className="relative z-10 max-w-7xl w-full mx-auto my-auto py-8">
-            <motion.div
-              initial={{ opacity: 0, y: 22 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-              className="text-center max-w-3xl mx-auto space-y-5 relative z-10 drop-shadow-[0_4px_24px_rgba(0,0,0,0.85)]"
-            >
-              <p className="font-syne font-extrabold text-xl sm:text-3xl tracking-[0.55em] pl-[0.55em] bg-gradient-to-r from-cyan-400 via-indigo-400 to-rose-400 bg-clip-text text-transparent">
+        {/* Bottom Cinema Fade so the poster typography reads sharply while upper video stays 100% open */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-[62%] z-[1] bg-gradient-to-t from-[#070709] via-[#070709]/70 to-transparent"
+        />
+
+        {/* Subtle Left Vertical Cinema Coordinate */}
+        <div
+          aria-hidden="true"
+          className="hidden lg:flex items-center gap-3 absolute right-8 top-1/2 -translate-y-1/2 z-10 [writing-mode:vertical-rl] text-[10px] font-mono-exif tracking-[0.35em] text-white/55 uppercase select-none"
+        >
+          <span>23.2599° N · 77.4126° E</span>
+          <span className="w-px h-10 bg-white/30" />
+          <span>OGI BHOPAL</span>
+        </div>
+
+        {/* Editorial Movie-Poster Hero anchored cleanly at bottom-left — ZERO boxy cards */}
+        <div className="relative z-10 max-w-7xl w-full mx-auto mt-auto pt-32 pb-6">
+          <motion.div
+            initial={{ opacity: 0, y: 28 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            className="space-y-6"
+          >
+            {/* Giant PIXELA Brand Title */}
+            <div className="flex items-center gap-4">
+              <span className="w-2.5 sm:w-3 h-14 sm:h-20 lg:h-24 rounded-full bg-gradient-to-b from-cyan-400 via-indigo-400 to-rose-400 shrink-0" />
+              <p className="font-syne font-extrabold text-6xl sm:text-8xl lg:text-[7.5rem] leading-[0.88] tracking-[0.18em] uppercase text-white [text-shadow:0_8px_32px_rgba(0,0,0,0.9)]">
                 PIXELA
               </p>
-
-              <h1 className="font-syne font-extrabold text-5xl sm:text-7xl lg:text-8xl leading-[0.94] tracking-tight uppercase">
-                BEHIND THE
-                <br />
-                <span className="bg-gradient-to-r from-indigo-400 via-purple-400 to-rose-400 bg-clip-text text-transparent">
-                  GLASS
-                </span>
-              </h1>
-
-              <p className="text-sm sm:text-base text-zinc-200 max-w-xl mx-auto leading-relaxed">
-                {CLUB_META.heroDescription}
-              </p>
-
-              <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-                <Link
-                  to="/gallery"
-                  className="px-6 py-3 bg-white text-black text-xs font-semibold tracking-[0.14em] uppercase hover:bg-indigo-100 transition-colors"
-                >
-                  VIEW PORTFOLIO
-                </Link>
-                <Link
-                  to="/about"
-                  className="px-6 py-3 border border-white/25 bg-black/40 backdrop-blur-sm text-white text-xs font-semibold tracking-[0.14em] uppercase hover:border-indigo-400 transition-colors"
-                >
-                  OUR MISSION
-                </Link>
-              </div>
-            </motion.div>
-          </div>
-
-          {/* Bottom Interactive Exposure Meter HUD */}
-          <div className="relative z-10 max-w-7xl w-full mx-auto flex flex-wrap items-center justify-between gap-3 text-[10px] font-mono-exif text-zinc-400">
-            <span>ISO {100 + Math.max(0, evValue) * 200}</span>
-
-            <div className="flex flex-col items-center gap-1">
-              <div className="flex items-center gap-1.5 bg-black/55 backdrop-blur-md border border-white/15 rounded-full px-3 py-1">
-                {EV_STEPS.map((step) => (
-                  <button
-                    key={step}
-                    type="button"
-                    onClick={() => setEvValue(step)}
-                    className={`px-1.5 py-0.5 rounded-full transition-colors cursor-pointer ${
-                      evValue === step
-                        ? 'bg-indigo-500 text-white font-bold'
-                        : 'text-zinc-400 hover:text-white'
-                    }`}
-                  >
-                    {step > 0 ? `+${step}` : step}
-                  </button>
-                ))}
-              </div>
-              <p className="tracking-[0.2em] text-[9px] text-zinc-400">
-                + EXPOSURE METER ({evValue > 0 ? `+${evValue}` : evValue} EV)
-              </p>
             </div>
 
-            <span>OGI BHOPAL</span>
+            {/* Smaller Kinetic Subtitle — Solid + Hollow Stroked Cinema Glass */}
+            <h1 className="font-syne font-extrabold text-[clamp(2rem,5.5vw,4.25rem)] leading-[0.95] tracking-[0.06em] uppercase select-none">
+              <span className="text-white [text-shadow:0_6px_24px_rgba(0,0,0,0.9)]">
+                BEHIND THE{' '}
+              </span>
+              <span
+                className="text-transparent transition-all duration-500 hover:text-white cursor-default"
+                style={{
+                  WebkitTextStroke: '1.5px rgba(255,255,255,0.95)',
+                  filter: 'drop-shadow(0 6px 20px rgba(0,0,0,0.85))',
+                }}
+              >
+                GLASS
+              </span>
+            </h1>
+          </motion.div>
+        </div>
+
+        {/* Bottom Interactive Exposure Meter HUD */}
+        <div className="relative z-10 max-w-7xl w-full mx-auto flex flex-wrap items-center justify-between gap-3 text-[10px] font-mono-exif text-zinc-400">
+          <span>ISO {100 + Math.max(0, evValue) * 200}</span>
+
+          <div className="flex flex-col items-center gap-1">
+            <div className="flex items-center gap-1.5 bg-black/55 backdrop-blur-md border border-white/15 rounded-full px-3 py-1">
+              {EV_STEPS.map((step) => (
+                <button
+                  key={step}
+                  type="button"
+                  onClick={() => setEvValue(step)}
+                  className={`px-1.5 py-0.5 rounded-full transition-colors cursor-pointer ${evValue === step
+                    ? 'bg-indigo-500 text-white font-bold'
+                    : 'text-zinc-400 hover:text-white'
+                    }`}
+                >
+                  {step > 0 ? `+${step}` : step}
+                </button>
+              ))}
+            </div>
+            <p className="tracking-[0.2em] text-[9px] text-zinc-400">
+              + EXPOSURE METER ({evValue > 0 ? `+${evValue}` : evValue} EV)
+            </p>
           </div>
+
+          <span>OGI BHOPAL</span>
+        </div>
       </section>
 
       <KineticMarquee variant="prism" />
@@ -173,13 +181,12 @@ export default function PrismHomePage() {
                   className="p-4 text-center"
                 >
                   <p
-                    className={`font-syne font-extrabold text-2xl sm:text-3xl ${
-                      idx === 0
-                        ? 'text-white'
-                        : idx === 1
+                    className={`font-syne font-extrabold text-2xl sm:text-3xl ${idx === 0
+                      ? 'text-white'
+                      : idx === 1
                         ? 'text-indigo-400'
                         : 'text-amber-400'
-                    }`}
+                      }`}
                   >
                     <CountUpNumber value={st.value} />
                   </p>
@@ -241,11 +248,10 @@ export default function PrismHomePage() {
                       key={t.id}
                       type="button"
                       onClick={() => setPosterTab(t.id)}
-                      className={`py-1.5 rounded-lg text-[11px] font-medium transition-colors cursor-pointer ${
-                        posterTab === t.id
-                          ? 'bg-indigo-500 text-white'
-                          : 'text-zinc-400 hover:text-white'
-                      }`}
+                      className={`py-1.5 rounded-lg text-[11px] font-medium transition-colors cursor-pointer ${posterTab === t.id
+                        ? 'bg-indigo-500 text-white'
+                        : 'text-zinc-400 hover:text-white'
+                        }`}
                     >
                       {t.label}
                     </button>
@@ -391,18 +397,16 @@ export default function PrismHomePage() {
                     type="button"
                     onClick={() => setActiveDna(idx)}
                     onMouseEnter={() => setActiveDna(idx)}
-                    className={`w-full text-left flex items-start gap-4 p-3.5 rounded-xl border transition-all cursor-pointer ${
-                      isActive
-                        ? 'bg-white/[0.06] border-indigo-400/60'
-                        : 'border-transparent hover:bg-white/[0.03]'
-                    }`}
+                    className={`w-full text-left flex items-start gap-4 p-3.5 rounded-xl border transition-all cursor-pointer ${isActive
+                      ? 'bg-white/[0.06] border-indigo-400/60'
+                      : 'border-transparent hover:bg-white/[0.03]'
+                      }`}
                   >
                     <div
-                      className={`w-10 h-10 rounded-xl border flex items-center justify-center shrink-0 transition-colors ${
-                        isActive
-                          ? 'bg-indigo-500/20 border-indigo-400 text-indigo-300'
-                          : 'bg-white/5 border-white/10 text-zinc-400'
-                      }`}
+                      className={`w-10 h-10 rounded-xl border flex items-center justify-center shrink-0 transition-colors ${isActive
+                        ? 'bg-indigo-500/20 border-indigo-400 text-indigo-300'
+                        : 'bg-white/5 border-white/10 text-zinc-400'
+                        }`}
                     >
                       <Icon className="w-4 h-4" />
                     </div>

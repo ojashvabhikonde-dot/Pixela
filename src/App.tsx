@@ -6,7 +6,6 @@ import PrismNavbar from './prism/PrismNavbar';
 import PrismFooter from './prism/PrismFooter';
 import PrismHomePage from './prism/PrismHomePage';
 
-const ThreeLensCanvas = lazy(() => import('./components/ThreeLensCanvas'));
 const PrismAboutPage = lazy(() => import('./prism/PrismAboutPage'));
 const PrismLeadershipPage = lazy(() => import('./prism/PrismLeadershipPage'));
 const PrismGalleryPage = lazy(() => import('./prism/PrismGalleryPage'));
@@ -33,11 +32,6 @@ function AppShell() {
         style={{ scaleX }}
         className="fixed top-0 left-0 right-0 h-[2px] origin-left z-[95] pointer-events-none bg-gradient-to-r from-cyan-400 via-indigo-400 to-rose-400"
       />
-
-      {/* Interactive 3D Three.js Camera Lens & Bokeh Backdrop */}
-      <Suspense fallback={null}>
-        <ThreeLensCanvas uiMode="prism" />
-      </Suspense>
 
       <PrismNavbar />
 
