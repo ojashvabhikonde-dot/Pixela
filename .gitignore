@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.local
+.env.*.local
+client_secret_*.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

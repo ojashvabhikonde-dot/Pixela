@@ -2,15 +2,15 @@ import { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Maximize2,
-  Search,
   Star,
-  LayoutGrid,
   Columns3,
   Sparkles,
-  Shuffle,
   Aperture,
+  Upload,
 } from 'lucide-react';
 import LightboxModal from '../components/LightboxModal';
+import CrewUploadModal from '../components/CrewUploadModal';
+import { supabase, GalleryUploadRow } from '../lib/supabase';
 import { GALLERY_FRAMES, GalleryFrame } from '../data/clubData';
 
 type GalleryCategory = 'All' | GalleryFrame['category'] | 'Selects';
@@ -34,9 +34,11 @@ function getTilt(id: string, idx: number): number {
 export default function PrismGalleryPage() {
   const [category, setCategory] = useState<GalleryCategory>('All');
   const [viewMode, setViewMode] = useState<ViewMode>('masonry');
-  const [query, setQuery] = useState('');
+  const [query] = useState('');
   const [hoveredId, setHoveredId] = useState<string | null>(null);
   const [lightboxIdx, setLightboxIdx] = useState<number | null>(null);
+  const [uploadOpen, setUploadOpen] = useState(false);
+  const [liveFrames, setLiveFrames] = useState<GalleryFrame[]>([]);
   const [selects, setSelects] = useState<string[]>(() => {
     try {
       const raw = localStorage.getItem(SELECTS_KEY);
@@ -54,6 +56,43 @@ export default function PrismGalleryPage() {
     }
   }, [selects]);
 
+  useEffect(() => {
+    if (!supabase) return;
+    let active = true;
+    const loadUploads = async () => {
+      const { data, error } = await supabase!
+        .from('gallery_uploads')
+        .select('*')
+        .eq('approved', true)
+        .order('created_at', { ascending: false });
+      if (!active || error || !data) return;
+      setLiveFrames(
+        (data as GalleryUploadRow[]).map((row) => ({
+          id: `sb-${row.id}`,
+          frameNumber: row.frame_number,
+          title: row.title,
+          category: row.category,
+          photographer: row.photographer,
+          unit: row.unit,
+          eventOrPlace: row.event_or_place,
+          date: row.date,
+          camera: row.camera,
+          lens: row.lens,
+          aperture: row.aperture,
+          shutter: row.shutter,
+          iso: row.iso,
+          image: row.image_url,
+        }))
+      );
+    };
+    loadUploads();
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const allFrames = useMemo(() => [...liveFrames, ...GALLERY_FRAMES], [liveFrames]);
+
   const toggleSelect = (id: string, e: React.MouseEvent) => {
     e.stopPropagation();
     setSelects((prev) =>
@@ -63,7 +102,7 @@ export default function PrismGalleryPage() {
 
   const visibleFrames = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return GALLERY_FRAMES.filter((f) => {
+    return allFrames.filter((f) => {
       const catMatch =
         category === 'All'
           ? true
@@ -78,13 +117,7 @@ export default function PrismGalleryPage() {
         f.camera.toLowerCase().includes(q);
       return catMatch && textMatch;
     });
-  }, [category, query, selects]);
-
-  const openRandomFrame = () => {
-    if (visibleFrames.length === 0) return;
-    const rand = Math.floor(Math.random() * visibleFrames.length);
-    setLightboxIdx(rand);
-  };
+  }, [allFrames, category, query, selects]);
 
   return (
     <div className="bg-[#070709] text-white min-h-screen relative overflow-hidden">
@@ -142,7 +175,14 @@ export default function PrismGalleryPage() {
               })}
             </div>
 
-
+            <button
+              type="button"
+              onClick={() => setUploadOpen(true)}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold bg-gradient-to-r from-indigo-500 to-blue-600 hover:from-indigo-400 hover:to-blue-500 text-white shadow-lg shadow-indigo-500/25 cursor-pointer transition-all"
+            >
+              <Upload className="w-3.5 h-3.5" />
+              <span>Upload (Crew)</span>
+            </button>
           </div>
         </div>
 
@@ -331,6 +371,12 @@ export default function PrismGalleryPage() {
         activeIndex={lightboxIdx}
         onClose={() => setLightboxIdx(null)}
         onSelect={(idx) => setLightboxIdx(idx)}
+      />
+
+      <CrewUploadModal
+        open={uploadOpen}
+        onClose={() => setUploadOpen(false)}
+        onUploaded={(newFrame) => setLiveFrames((prev) => [newFrame, ...prev])}
       />
     </div>
   );
